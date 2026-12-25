@@ -1,16 +1,12 @@
 import requests
 
 BASE_URL = "https://restcountries.com/v3.1"
-
-
 def chercher_pays(nom):
-
     if not nom.strip():
-        print("Veuillez saisir le nom d'un pays.")
+        
+        print("saisir le nom d'un pays ")
         return None
-
     url = BASE_URL + "/name/" + nom.strip()
-
     try:
         response = requests.get(url, timeout=10)
 
@@ -29,12 +25,16 @@ def chercher_pays(nom):
                 "langues": list(pays.get("languages", {}).values()),
                 "devises": list(pays.get("currencies", {}).keys())
             }
-
             return infos
-
         elif response.status_code == 404:
             print("Pays introuvable.")
             return None
-
+        
         else:
-restcountries.com
+             print("Erreur API :", response.status_code)
+             return None
+    except requests.exceptions.RequestException:
+        print("Erreur de connexion.")
+        return None
+    
+    
