@@ -68,7 +68,7 @@ WorldInfo/
 ### 1. Cloner le dépôt
 
 ```bash
-git clone https://github.com/kharroubif9-alt/WorldInfo.git
+https://github.com/kharroubif9-alt/WorldInfo.git
 ```
 
 ### 2. Accéder au dossier
