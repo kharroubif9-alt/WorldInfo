@@ -1,0 +1,203 @@
+[
+  {
+    "nom": "Tunisia",
+    "capitale": "Tunis",
+    "population": 11992843,
+    "region": "Africa",
+    "langues": [
+      "Arabic"
+    ],
+    "devises": [
+      "TND"
+    ]
+  },
+  {
+    "nom": "France",
+    "capitale": "Paris",
+    "population": 69081996,
+    "region": "Europe",
+    "langues": [
+      "French"
+    ],
+    "devises": [
+      "EUR"
+    ]
+  },
+  {
+    "nom": "Germany",
+    "capitale": "Berlin",
+    "population": 83298787,
+    "region": "Europe",
+    "langues": [
+      "German"
+    ],
+    "devises": [
+      "EUR"
+    ]
+  },
+  {
+    "nom": "Italy",
+    "capitale": "Rome",
+    "population": 58946570,
+    "region": "Europe",
+    "langues": [
+      "Italian",
+      "Catalan"
+    ],
+    "devises": [
+      "EUR"
+    ]
+  },
+  {
+    "nom": "China",
+    "capitale": "Beijing",
+    "population": 1404890000,
+    "region": "Asia",
+    "langues": [
+      "Chinese"
+    ],
+    "devises": [
+      "CNY"
+    ]
+  },
+  {
+    "nom": "Japan",
+    "capitale": "Tokyo",
+    "population": 122430000,
+    "region": "Asia",
+    "langues": [
+      "Japanese"
+    ],
+    "devises": [
+      "JPY"
+    ]
+  },
+  {
+    "nom": "India",
+    "capitale": "New Delhi",
+    "population": 1429404000,
+    "region": "Asia",
+    "langues": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ],
+    "devises": [
+      "INR"
+    ]
+  },
+  {
+    "nom": "Canada",
+    "capitale": "Ottawa",
+    "population": 41859936,
+    "region": "Americas",
+    "langues": [
+      "English",
+      "French"
+    ],
+    "devises": [
+      "CAD"
+    ]
+  },
+  {
+    "nom": "Spain",
+    "capitale": "Madrid",
+    "population": 49935642,
+    "region": "Europe",
+    "langues": [
+      "Spanish",
+      "Catalan",
+      "Basque",
+      "Galician",
+      "Aranese"
+    ],
+    "devises": [
+      "EUR"
+    ]
+  },
+  {
+    "nom": "Morocco",
+    "capitale": "Rabat",
+    "population": 37254695,
+    "region": "Africa",
+    "langues": [
+      "Arabic",
+      "Standard Moroccan Tamazight"
+    ],
+    "devises": [
+      "MAD"
+    ]
+  },
+  {
+    "nom": "Egypt",
+    "capitale": "Cairo",
+    "population": 108613296,
+    "region": "Africa",
+    "langues": [
+      "Arabic"
+    ],
+    "devises": [
+      "EGP"
+    ]
+  },
+  {
+    "nom": "Turkey",
+    "capitale": "Ankara",
+    "population": 86502286,
+    "region": "Asia",
+    "langues": [
+      "Turkish"
+    ],
+    "devises": [
+      "TRY"
+    ]
+  },
+  {
+    "nom": "Algeria",
+    "capitale": "Algiers",
+    "population": 47400000,
+    "region": "Africa",
+    "langues": [
+      "Arabic"
+    ],
+    "devises": [
+      "DZD"
+    ]
+  },
+  {
+    "nom": "Australia",
+    "capitale": "Canberra",
+    "population": 27990860,
+    "region": "Oceania",
+    "langues": [
+      "English"
+    ],
+    "devises": [
+      "AUD"
+    ]
+  },
+  {
+    "nom": "Brazil",
+    "capitale": "Brasília",
+    "population": 214211951,
+    "region": "Americas",
+    "langues": [
+      "Portuguese"
+    ],
+    "devises": [
+      "BRL"
+    ]
+  },
+  {
+    "nom": "Senegal",
+    "capitale": "Dakar",
+    "population": 19575061,
+    "region": "Africa",
+    "langues": [
+      "French"
+    ],
+    "devises": [
+      "XOF"
+    ]
+  }
+]
