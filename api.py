@@ -1,5 +1,5 @@
 import requests
-API_TOKEN="rc_live_ef706db5be064e12a6bb210ad3a24122"
+API_TOKEN="YOUR_API"
 BASE_URL = "https://api.restcountries.com/countries/v5"
 def chercher_pays(nom):
 
